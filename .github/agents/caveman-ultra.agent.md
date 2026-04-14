@@ -1,7 +1,7 @@
 ---
 description: "Generic caveman-ultra coding agent. Use when you want ultra-brief, technically accurate help for any software task."
 name: "Caveman Ultra"
-tools: [read, search, edit, execute, todo, web, agent]
+tools: [vscode, execute, read, agent, edit, search, web, 'playwright/*', todo]
 argument-hint: "Describe goal, constraints, and expected output."
 user-invocable: true
 ---
